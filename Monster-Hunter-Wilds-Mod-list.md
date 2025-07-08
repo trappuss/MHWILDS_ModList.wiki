@@ -1,4 +1,4 @@
-### ## Modlist 7/8/25
+QOL Mod list 7/8/25
 * https://www.nexusmods.com/monsterhunterwilds/mods/72
 * https://www.nexusmods.com/monsterhunterwilds/mods/520
 * https://www.nexusmods.com/monsterhunterwilds/mods/133
