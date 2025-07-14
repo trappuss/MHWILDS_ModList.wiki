@@ -1,6 +1,6 @@
 # TRAP's Monster Hunter Wilds Modding Wiki
 
-This wiki serves as my central hub for all modding-related research, experimentation, and documentation for *Monster Hunter Wilds*. It’s meant to be a structured, expandable archive of everything I learn while modding Wilds, nothing professional just useful notes. I'm also obviously using ChatGPT to assist with the temporary structure as I'm used to using Notion and not Github.
+This wiki serves as my central hub for all modding-related research, experimentation, and documentation for *Monster Hunter Wilds*. It’s meant to be a structured, expandable archive of everything I learn while modding Wilds, nothing professional just useful notes. I'm also obviously using ChatGPT to assist with the temporary structure as I'm used to using Notion and not Github. Obviously when doing reseach I'm going to be grabbing from other people, mostly NSACloud but I don't claim to own any of their stuff it's just research for me to use.
 
 ---
 
