@@ -18,7 +18,7 @@ The goal of this wiki is to:
 
 ## Categories
 
-### [Blender and General](./Blender-and-General.md)
+### [Blender and General Notes](./Blender-and-General.md)
 Notes on using Blender for *Wilds* modding, import/export workflows, file prep, and general 3D practices relevant to the game.
 
 ### [Material and Texture Notes](./Material-and-Texture-Notes.md)
@@ -30,17 +30,17 @@ Details on mesh formats, rigging, bone structures, model hierarchy, and any find
 ### [Texture Formats](./Texture-Formats.md)
 Breakdowns of texture types used in the game, including compression (e.g. BC7), alpha channels, and expected format for various asset types.
 
-### [Model Locations](./Model-Locations.md)
+### [Special File Locations](./Model-Locations.md)
 Reference list of where key models are located within the game’s file structure (e.g. weapons, armor, environment pieces).
 
 ### [IDs](./IDs.md)
 Collected data on internal ID values for items, models, textures, or any other indexed assets that use fixed identifiers.
 
-### [Modding Resources](./Modding-Resources.md)
-Guides and step-by-step instructions on how to create, install, and distribute mods. Includes notes on mod folder structure and compatibility.
-
 ### [Tool Resources](./Tool-Resources.md)
 Links and documentation for tools used in the modding workflow (e.g. extractors, converters, batch processors), plus any custom tools I create.
+
+### [Modding Resources](./Modding-Resources.md)
+Guides and step-by-step instructions on how to create, install, and distribute mods. Includes notes on mod folder structure and compatibility.
 
 ### [Community Resources](./Community-Resources.md)
 Useful community links, such as forums, Discord servers, GitHub repos, or documentation shared by other modders.
@@ -50,7 +50,7 @@ List of mods I use that don't affect gameplay too directly and won't get you ban
 
 ---
 
-## Notes
+## Other Notes
 
 - This wiki is a living document and will be updated as I uncover more information.  
 - Some sections may contain experimental or unverified findings; those will be marked clearly.  
