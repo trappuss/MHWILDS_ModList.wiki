@@ -47,33 +47,7 @@ Useful community links, such as forums, Discord servers, GitHub repos, or docume
 
 ### [Personal Quality-of-Life Modlist 7/8/25](./Personal-Modlist.md)
 List of mods I use that don't affect gameplay too directly and won't get you banned.
-* https://www.nexusmods.com/monsterhunterwilds/mods/72
-* https://www.nexusmods.com/monsterhunterwilds/mods/520
-* https://www.nexusmods.com/monsterhunterwilds/mods/133
-* https://www.nexusmods.com/monsterhunterwilds/mods/142
-* https://www.nexusmods.com/monsterhunterwilds/mods/838
-* https://www.nexusmods.com/monsterhunterwilds/mods/3
-* https://www.nexusmods.com/monsterhunterwilds/mods/1148
-* https://www.nexusmods.com/monsterhunterwilds/mods/1902
-* https://www.nexusmods.com/monsterhunterwilds/mods/1840
-* https://www.nexusmods.com/monsterhunterwilds/mods/1380
-* https://www.nexusmods.com/monsterhunterwilds/mods/1053
-* https://www.nexusmods.com/monsterhunterwilds/mods/2098
-* https://www.nexusmods.com/monsterhunterwilds/mods/1923
-* https://www.nexusmods.com/monsterhunterwilds/mods/93
-* https://www.nexusmods.com/monsterhunterwilds/mods/65
-* https://www.nexusmods.com/monsterhunterwilds/mods/573
-* https://www.nexusmods.com/monsterhunterwilds/mods/2561
-* https://www.nexusmods.com/monsterhunterwilds/mods/1548
-* https://www.nexusmods.com/monsterhunterwilds/mods/1544
-* https://www.nexusmods.com/monsterhunterwilds/mods/1651
-* https://www.nexusmods.com/monsterhunterwilds/mods/1651
-* https://www.nexusmods.com/monsterhunterwilds/mods/19
-* https://www.nexusmods.com/monsterhunterwilds/mods/81
-* https://www.nexusmods.com/monsterhunterwilds/mods/367
-* https://www.nexusmods.com/monsterhunterwilds/mods/2307
-* https://www.nexusmods.com/monsterhunterwilds/mods/38
-* https://www.nexusmods.com/monsterhunterwilds/mods/141
+
 ---
 
 ## Notes
